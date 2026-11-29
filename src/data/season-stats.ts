@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-11-28";
+export const seasonTakenAt = "2026-11-29";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 18, goals: 4, division: "Championship", updatedAt: "2026-11-27", source: "Kuryu Matsuki" },
@@ -38,12 +38,12 @@ export const seasonStats: SeasonStat[] = [
   { slug: "koki-ando", apps: 5, goals: 1, division: "Belgian Division 2", updatedAt: "2026-10-11", source: "Koki Ando (footballer)" },
   { slug: "yu-hirakawa", apps: 5, goals: 1, division: "EFL Championship", updatedAt: "2026-09-05", source: "Yū Hirakawa" },
   { slug: "yuki-kobayashi", apps: 5, goals: 1, division: "Ekstraklasa", updatedAt: "2026-09-03", source: "Yuki Kobayashi (footballer, born 2000)" },
-  { slug: "ao-tanaka", apps: 3, goals: 1, division: "Premier League", updatedAt: "2026-09-14", source: "Ao Tanaka" },
   { slug: "yuta-nakayama", apps: 3, goals: 1, division: "J1 League", updatedAt: "2026-10-15", source: "Yūta Nakayama" },
   { slug: "koki-saito", apps: 2, goals: 1, division: "EFL Championship", updatedAt: "2026-08-29", source: "Kōki Saitō (footballer)" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },
+  { slug: "ao-tanaka", apps: 11, goals: 0, division: "Premier League", updatedAt: "2026-11-28", source: "Ao Tanaka" },
+  { slug: "zion-suzuki", apps: 11, goals: 0, division: "Premier League", updatedAt: "2026-11-28", source: "Zion Suzuki" },
   { slug: "junnosuke-suzuki", apps: 10, goals: 0, division: "Danish Superliga", updatedAt: "2026-10-29", source: "Junnosuke Suzuki" },
-  { slug: "zion-suzuki", apps: 10, goals: 0, division: "Premier League", updatedAt: "2026-11-24", source: "Zion Suzuki" },
   { slug: "keigo-tsunemoto", apps: 9, goals: 0, division: "Swiss Super League", updatedAt: "2026-10-02", source: "Keigo Tsunemoto" },
   { slug: "tobias-storm", apps: 9, goals: 0, division: "Eredivisie", updatedAt: "2026-10-25", source: "Tobias Storm" },
   { slug: "tomoki-iwata", apps: 9, goals: 0, division: "Championship", updatedAt: "2026-10-10", source: "Tomoki Iwata" },

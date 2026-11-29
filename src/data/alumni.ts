@@ -225,7 +225,7 @@ export const alumni: Alumnus[] = [
     article: "稲本潤一",
     from: 2001,
     to: 2010,
-    spells: [{ club: "アーセナルFC", country: "ENG", from: 2001, to: 2002 }, { club: "フラムFC", country: "ENG", from: 2002, to: 2004 }, { club: "ウェスト・ブロムウィッチ・アルビオン", country: "ENG", from: 2004, to: 2006 }, { club: "カーディフ・シティFC", country: "WAL", from: 2004, to: 2005 }, { club: "ガラタサライSK (サッカー)", country: "TUR", from: 2006, to: 2007 }, { club: "アイントラハト・フランクフルト", country: "GER", from: 2007, to: 2009 }, { club: "スタッド・レンヌ", country: "FRA", from: 2009, to: 2010 }],
+    spells: [{ club: "アーセナルFC", country: "ENG", from: 2001, to: 2002 }, { club: "フラムFC", country: "ENG", from: 2002, to: 2004 }, { club: "ウェスト・ブロムウィッチ・アルビオンFC", country: "ENG", from: 2004, to: 2006 }, { club: "カーディフ・シティFC", country: "WAL", from: 2004, to: 2005 }, { club: "ガラタサライSK (サッカー)", country: "TUR", from: 2006, to: 2007 }, { club: "アイントラハト・フランクフルト", country: "GER", from: 2007, to: 2009 }, { club: "スタッド・レンヌ", country: "FRA", from: 2009, to: 2010 }],
   },
   {
     nameJa: "高原直泰",
@@ -2284,13 +2284,6 @@ export const alumni: Alumnus[] = [
     from: 2019,
     to: null,
     spells: [{ club: "ニューメキシコ・ユナイテッド", country: "USA", from: 2019, to: 2019 }, { club: "ユングスキーレSK", country: "SWE", from: 2021, to: null }],
-  },
-  {
-    nameJa: "川﨑咲耶",
-    article: "川﨑咲耶",
-    from: 2019,
-    to: 2020,
-    spells: [{ club: "FCヴァッカー・インスブルック (女子)", country: "AUT", from: 2019, to: 2020 }],
   },
   {
     nameJa: "泉澤仁",
