@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-11-29",
+ "takenAt": "2026-12-01",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -119,15 +119,15 @@
    "apps": 0,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-11-25",
+   "updatedAt": "2026-11-28",
    "source": "Reo Hatate"
   },
   "久保建英": {
    "division": "La Liga",
-   "apps": 9,
+   "apps": 10,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-11-22",
+   "updatedAt": "2026-11-29",
    "source": "Takefusa Kubo"
   },
   "橋岡大樹": {
@@ -212,10 +212,10 @@
   },
   "坂元達裕": {
    "division": "Premier League",
-   "apps": 7,
+   "apps": 8,
    "goals": 2,
    "european": true,
-   "updatedAt": "2026-11-21",
+   "updatedAt": "2026-11-28",
    "source": "Tatsuhiro Sakamoto"
   },
   "三戸舜介": {
@@ -388,10 +388,10 @@
   },
   "中村敬斗": {
    "division": "Ligue 1",
-   "apps": 5,
-   "goals": 0,
+   "apps": 7,
+   "goals": 1,
    "european": true,
-   "updatedAt": "2026-11-01",
+   "updatedAt": "2026-11-30",
    "source": "Keito Nakamura"
   },
   "中村草太": {
@@ -468,10 +468,10 @@
   },
   "南野拓実": {
    "division": "Ligue 1",
-   "apps": 4,
+   "apps": 5,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-11-29",
    "source": "Takumi Minamino"
   },
   "畑大雅": {
