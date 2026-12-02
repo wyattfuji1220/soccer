@@ -7,7 +7,7 @@ import type { Club } from "@/lib/types";
  * リダイレクト解決で正式な記事名に寄せている。
  * 現所属選手がいる、または過去に2人以上が在籍したクラブだけを収録している。
  *
- * 最終取得: 2026-12-01
+ * 最終取得: 2026-12-02
  */
 export const clubs: Club[] = [
   {
@@ -379,6 +379,17 @@ export const clubs: Club[] = [
     ],
   },
   {
+    slug: "br-ndby-if",
+    name: "ブレンビーIF",
+    nameEn: "Brøndby IF",
+    article: "ブレンビーIF",
+    countries: ["DEN"],
+    currentPlayers: ["福田翔生"],
+    pastPlayers: [
+      { nameJa: "鈴木唯人", years: "2023-2025", loan: false },
+    ],
+  },
+  {
     slug: "spvgg-greuther-furth",
     name: "SpVggグロイター・フュルト",
     nameEn: "SpVgg Greuther Fürth",
@@ -691,7 +702,7 @@ export const clubs: Club[] = [
     name: "ASモナコ",
     nameEn: "AS Monaco FC",
     article: "ASモナコ",
-    countries: ["MON"],
+    countries: ["FRA"],
     currentPlayers: ["南野拓実"],
     pastPlayers: [
 
@@ -715,17 +726,6 @@ export const clubs: Club[] = [
     article: "カールスルーエSC",
     countries: ["GER"],
     currentPlayers: ["福田師王"],
-    pastPlayers: [
-
-    ],
-  },
-  {
-    slug: "br-ndby-if",
-    name: "ブレンビーIF",
-    nameEn: "Brøndby IF",
-    article: "ブレンビーIF",
-    countries: ["DEN"],
-    currentPlayers: ["福田翔生"],
     pastPlayers: [
 
     ],
