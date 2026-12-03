@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-02",
+ "takenAt": "2026-12-03",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -92,18 +92,18 @@
   },
   "鎌田大地": {
    "division": "Premier League",
-   "apps": 9,
+   "apps": 13,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-11-05",
+   "updatedAt": "2026-12-02",
    "source": "Daichi Kamada"
   },
   "岩田智輝": {
    "division": "Championship",
-   "apps": 9,
+   "apps": 18,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-10",
+   "updatedAt": "2026-11-28",
    "source": "Tomoki Iwata"
   },
   "喜多壱也": {
@@ -233,6 +233,14 @@
    "european": true,
    "updatedAt": "2026-08-28",
    "source": "Kōji Miyoshi"
+  },
+  "三笘薫": {
+   "division": "Premier League",
+   "apps": 0,
+   "goals": 0,
+   "european": true,
+   "updatedAt": "2026-05-09",
+   "source": "Kaoru Mitoma"
   },
   "山本理仁": {
    "division": "Bundesliga",
@@ -436,10 +444,10 @@
   },
   "田中碧": {
    "division": "Premier League",
-   "apps": 11,
+   "apps": 12,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-02",
    "source": "Ao Tanaka"
   },
   "渡辺剛": {
@@ -516,10 +524,10 @@
   },
   "福田翔生": {
    "division": "Danish Superliga",
-   "apps": 6,
+   "apps": 11,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-09-17",
+   "updatedAt": "2026-12-01",
    "source": "Shō Fukuda"
   },
   "平河悠": {
@@ -556,10 +564,10 @@
   },
   "鈴木彩艶": {
    "division": "Premier League",
-   "apps": 11,
+   "apps": 12,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-02",
    "source": "Zion Suzuki"
   },
   "鈴木淳之介": {
