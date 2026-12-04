@@ -7,7 +7,7 @@ import type { Club } from "@/lib/types";
  * リダイレクト解決で正式な記事名に寄せている。
  * 現所属選手がいる、または過去に2人以上が在籍したクラブだけを収録している。
  *
- * 最終取得: 2026-12-03
+ * 最終取得: 2026-12-04
  */
 export const clubs: Club[] = [
   {
@@ -702,7 +702,7 @@ export const clubs: Club[] = [
     name: "ASモナコ",
     nameEn: "AS Monaco FC",
     article: "ASモナコ",
-    countries: ["FRA"],
+    countries: ["MON"],
     currentPlayers: ["南野拓実"],
     pastPlayers: [
 
