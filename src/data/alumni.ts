@@ -2878,7 +2878,7 @@ export const alumni: Alumnus[] = [
     article: "小川航基",
     from: 2023,
     to: 2026,
-    spells: [{ club: "NECナイメヘン", country: "NLD", from: 2023, to: 2024 }, { club: "NEC", country: "NLD", from: 2024, to: 2026 }],
+    spells: [{ club: "NECナイメヘン", country: "NLD", from: 2023, to: 2024 }, { club: "NECナイメヘン", country: "NLD", from: 2024, to: 2026 }],
   },
   {
     nameJa: "小田裕太郎",
@@ -2989,8 +2989,8 @@ export const alumni: Alumnus[] = [
     nameJa: "デューク・カルロス",
     article: "デューク・カルロス",
     from: 2024,
-    to: null,
-    spells: [{ club: "ヴァルミエラFC", country: "LAT", from: 2024, to: 2024 }, { club: "FCヘゲルマン", country: "LTU", from: 2025, to: null }],
+    to: 2026,
+    spells: [{ club: "ヴァルミエラFC", country: "LAT", from: 2024, to: 2024 }, { club: "FCヘゲルマン", country: "LTU", from: 2025, to: 2026 }],
   },
   {
     nameJa: "花城琳斗",

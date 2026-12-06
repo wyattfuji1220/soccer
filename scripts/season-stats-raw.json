@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-05",
+ "takenAt": "2026-12-06",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -476,10 +476,10 @@
   },
   "南野拓実": {
    "division": "Ligue 1",
-   "apps": 5,
+   "apps": 6,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-11-29",
+   "updatedAt": "2026-12-05",
    "source": "Takumi Minamino"
   },
   "畑大雅": {
@@ -564,10 +564,10 @@
   },
   "鈴木彩艶": {
    "division": "Premier League",
-   "apps": 12,
+   "apps": 13,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-05",
    "source": "Zion Suzuki"
   },
   "鈴木淳之介": {
