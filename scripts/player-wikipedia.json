@@ -523,7 +523,7 @@
       "clubEn": "Wolverhampton Wanderers F.C.",
       "leagueLabel": "EFLチャンピオンシップ",
       "leagueArticle": "EFLチャンピオンシップ",
-      "leagueDivision": "2部",
+      "leagueDivision": null,
       "leagueId": "championship",
       "abroad": true,
       "checkedAt": "2026-12-08"
