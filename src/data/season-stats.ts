@@ -11,18 +11,18 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-08";
+export const seasonTakenAt = "2026-12-10";
 
 export const seasonStats: SeasonStat[] = [
-  { slug: "kuryu-matsuki", apps: 18, goals: 4, division: "Championship", updatedAt: "2026-11-27", source: "Kuryu Matsuki" },
+  { slug: "kuryu-matsuki", apps: 19, goals: 4, division: "Championship", updatedAt: "2026-12-09", source: "Kuryu Matsuki" },
   { slug: "yuito-suzuki", apps: 7, goals: 4, division: "Bundesliga", updatedAt: "2026-10-31", source: "Yuito Suzuki" },
   { slug: "taichi-hara", apps: 9, goals: 3, division: "2. Bundesliga", updatedAt: "2026-10-23", source: "Taichi Hara" },
-  { slug: "ayase-ueda", apps: 4, goals: 3, division: "Eredivisie", updatedAt: "2026-11-25", source: "Ayase Ueda" },
+  { slug: "ayase-ueda", apps: 4, goals: 3, division: "Eredivisie", updatedAt: "2026-12-09", source: "Ayase Ueda" },
   { slug: "daiki-matsuoka", apps: 11, goals: 2, division: "Slovak First Football League", updatedAt: "2026-10-31", source: "Daiki Matsuoka" },
   { slug: "ryuya-morishita", apps: 11, goals: 2, division: "Championship", updatedAt: "2026-10-17", source: "Ryōya Morishita" },
   { slug: "kodai-sano", apps: 10, goals: 2, division: "Eredivisie", updatedAt: "2026-11-04", source: "Kodai Sano (footballer)" },
+  { slug: "tatsuhiro-sakamoto", apps: 10, goals: 2, division: "Premier League", updatedAt: "2026-12-05", source: "Tatsuhiro Sakamoto" },
   { slug: "junya-ito", apps: 9, goals: 2, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Junya Itō" },
-  { slug: "tatsuhiro-sakamoto", apps: 7, goals: 2, division: "Premier League", updatedAt: "2026-11-21", source: "Tatsuhiro Sakamoto" },
   { slug: "shuto-machino", apps: 6, goals: 2, division: "Bundesliga", updatedAt: "2026-10-31", source: "Shūto Machino" },
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
@@ -44,7 +44,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "koki-saito", apps: 2, goals: 1, division: "EFL Championship", updatedAt: "2026-08-29", source: "Kōki Saitō (footballer)" },
   { slug: "tomoki-iwata", apps: 18, goals: 0, division: "Championship", updatedAt: "2026-11-28", source: "Tomoki Iwata" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },
-  { slug: "zion-suzuki", apps: 13, goals: 0, division: "Premier League", updatedAt: "2026-12-05", source: "Zion Suzuki" },
+  { slug: "zion-suzuki", apps: 13, goals: 0, division: "Premier League", updatedAt: "2026-12-08", source: "Zion Suzuki" },
   { slug: "ao-tanaka", apps: 12, goals: 0, division: "Premier League", updatedAt: "2026-12-02", source: "Ao Tanaka" },
   { slug: "sho-fukuda", apps: 11, goals: 0, division: "Danish Superliga", updatedAt: "2026-12-01", source: "Shō Fukuda" },
   { slug: "junnosuke-suzuki", apps: 10, goals: 0, division: "Danish Superliga", updatedAt: "2026-10-29", source: "Junnosuke Suzuki" },
@@ -81,7 +81,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "kaoru-mitoma", apps: 0, goals: 0, division: "Premier League", updatedAt: "2026-05-09", source: "Kaoru Mitoma" },
   { slug: "kazunari-kita", apps: 0, goals: 0, division: "Segunda División", updatedAt: "2026-05-24", source: "Kazunari Kita" },
   { slug: "kota-takai", apps: 0, goals: 0, division: "Belgian Pro League", updatedAt: "2026-04-25", source: "Kōta Takai" },
-  { slug: "reo-hatate", apps: 0, goals: 0, division: null, updatedAt: "2026-12-06", source: "Reo Hatate" },
+  { slug: "reo-hatate", apps: 0, goals: 0, division: null, updatedAt: "2026-12-09", source: "Reo Hatate" },
   { slug: "ryunosuke-sato", apps: 0, goals: 0, division: "La Liga", updatedAt: "2026-03-06", source: "Ryūnosuke Satō" },
   { slug: "shiou-fukuda", apps: 0, goals: 0, division: "2. Bundesliga", updatedAt: "2026-05-17", source: "Shiō Fukuda" },
   { slug: "sota-kawasaki", apps: 0, goals: 0, division: "Bundesliga", updatedAt: "2026-10-27", source: "Sōta Kawasaki" },
