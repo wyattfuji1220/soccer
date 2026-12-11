@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-10";
+export const seasonTakenAt = "2026-12-11";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 19, goals: 4, division: "Championship", updatedAt: "2026-12-09", source: "Kuryu Matsuki" },
@@ -21,13 +21,13 @@ export const seasonStats: SeasonStat[] = [
   { slug: "daiki-matsuoka", apps: 11, goals: 2, division: "Slovak First Football League", updatedAt: "2026-10-31", source: "Daiki Matsuoka" },
   { slug: "ryuya-morishita", apps: 11, goals: 2, division: "Championship", updatedAt: "2026-10-17", source: "Ryōya Morishita" },
   { slug: "kodai-sano", apps: 10, goals: 2, division: "Eredivisie", updatedAt: "2026-11-04", source: "Kodai Sano (footballer)" },
-  { slug: "tatsuhiro-sakamoto", apps: 10, goals: 2, division: "Premier League", updatedAt: "2026-12-05", source: "Tatsuhiro Sakamoto" },
   { slug: "junya-ito", apps: 9, goals: 2, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Junya Itō" },
+  { slug: "tatsuhiro-sakamoto", apps: 7, goals: 2, division: "Premier League", updatedAt: "2026-11-21", source: "Tatsuhiro Sakamoto" },
   { slug: "shuto-machino", apps: 6, goals: 2, division: "Bundesliga", updatedAt: "2026-10-31", source: "Shūto Machino" },
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
-  { slug: "takefusa-kubo", apps: 10, goals: 1, division: "La Liga", updatedAt: "2026-11-29", source: "Takefusa Kubo" },
+  { slug: "takefusa-kubo", apps: 10, goals: 1, division: "La Liga", updatedAt: "2026-12-10", source: "Takefusa Kubo" },
   { slug: "yuki-ohashi", apps: 9, goals: 1, division: "Championship", updatedAt: "2026-12-08", source: "Yūki Ōhashi" },
   { slug: "ayumu-yokoyama", apps: 8, goals: 1, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Ayumu Yokoyama" },
   { slug: "keito-nakamura", apps: 8, goals: 1, division: "Ligue 1", updatedAt: "2026-11-29", source: "Keito Nakamura" },
@@ -61,7 +61,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "ayumu-seko", apps: 6, goals: 0, division: null, updatedAt: "2026-10-10", source: "Ayumu Seko" },
   { slug: "daiki-hashioka", apps: 6, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Daiki Hashioka" },
   { slug: "koki-machida", apps: 6, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Kōki Machida" },
-  { slug: "takumi-minamino", apps: 6, goals: 0, division: "Ligue 1", updatedAt: "2026-12-05", source: "Takumi Minamino" },
+  { slug: "takumi-minamino", apps: 6, goals: 0, division: "Ligue 1", updatedAt: "2026-12-10", source: "Takumi Minamino" },
   { slug: "takuya-ogiwara", apps: 6, goals: 0, division: "Belgian Pro League", updatedAt: "2026-10-11", source: "Takuya Ogiwara" },
   { slug: "kaito-mizuta", apps: 5, goals: 0, division: "Ligue 1", updatedAt: "2026-10-18", source: "Kaito Mizuta" },
   { slug: "kento-shiogai", apps: 5, goals: 0, division: "2. Bundesliga", updatedAt: "2026-09-12", source: "Kento Shiogai" },

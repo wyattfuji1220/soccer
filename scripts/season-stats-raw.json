@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-10",
+ "takenAt": "2026-12-11",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -127,7 +127,7 @@
    "apps": 10,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-11-29",
+   "updatedAt": "2026-12-10",
    "source": "Takefusa Kubo"
   },
   "橋岡大樹": {
@@ -212,10 +212,10 @@
   },
   "坂元達裕": {
    "division": "Premier League",
-   "apps": 10,
+   "apps": 7,
    "goals": 2,
    "european": true,
-   "updatedAt": "2026-12-05",
+   "updatedAt": "2026-11-21",
    "source": "Tatsuhiro Sakamoto"
   },
   "三戸舜介": {
@@ -479,7 +479,7 @@
    "apps": 6,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-05",
+   "updatedAt": "2026-12-10",
    "source": "Takumi Minamino"
   },
   "畑大雅": {
