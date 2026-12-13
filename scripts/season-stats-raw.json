@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-12",
+ "takenAt": "2026-12-13",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -36,10 +36,10 @@
   },
   "伊東純也": {
    "division": "Belgian Pro League",
-   "apps": 9,
+   "apps": 14,
    "goals": 2,
    "european": true,
-   "updatedAt": "2026-10-25",
+   "updatedAt": "2026-12-12",
    "source": "Junya Itō"
   },
   "伊藤敦樹": {
@@ -292,10 +292,10 @@
   },
   "松木玖生": {
    "division": "Championship",
-   "apps": 19,
+   "apps": 20,
    "goals": 4,
    "european": true,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-12",
    "source": "Kuryu Matsuki"
   },
   "上田綺世": {
