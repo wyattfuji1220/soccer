@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-13";
+export const seasonTakenAt = "2026-12-14";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 20, goals: 4, division: "Championship", updatedAt: "2026-12-12", source: "Kuryu Matsuki" },
@@ -27,7 +27,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
-  { slug: "takefusa-kubo", apps: 10, goals: 1, division: "La Liga", updatedAt: "2026-12-10", source: "Takefusa Kubo" },
+  { slug: "takefusa-kubo", apps: 11, goals: 1, division: "La Liga", updatedAt: "2026-12-13", source: "Takefusa Kubo" },
   { slug: "yuki-ohashi", apps: 9, goals: 1, division: "Championship", updatedAt: "2026-12-08", source: "Yūki Ōhashi" },
   { slug: "ayumu-yokoyama", apps: 8, goals: 1, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Ayumu Yokoyama" },
   { slug: "keito-nakamura", apps: 8, goals: 1, division: "Ligue 1", updatedAt: "2026-11-29", source: "Keito Nakamura" },
@@ -43,8 +43,8 @@ export const seasonStats: SeasonStat[] = [
   { slug: "yuta-nakayama", apps: 3, goals: 1, division: "J1 League", updatedAt: "2026-10-15", source: "Yūta Nakayama" },
   { slug: "koki-saito", apps: 2, goals: 1, division: "EFL Championship", updatedAt: "2026-08-29", source: "Kōki Saitō (footballer)" },
   { slug: "tomoki-iwata", apps: 18, goals: 0, division: "Championship", updatedAt: "2026-11-28", source: "Tomoki Iwata" },
+  { slug: "zion-suzuki", apps: 14, goals: 0, division: "Premier League", updatedAt: "2026-12-13", source: "Zion Suzuki" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },
-  { slug: "zion-suzuki", apps: 13, goals: 0, division: "Premier League", updatedAt: "2026-12-08", source: "Zion Suzuki" },
   { slug: "ao-tanaka", apps: 12, goals: 0, division: "Premier League", updatedAt: "2026-12-02", source: "Ao Tanaka" },
   { slug: "sho-fukuda", apps: 11, goals: 0, division: "Danish Superliga", updatedAt: "2026-12-01", source: "Shō Fukuda" },
   { slug: "junnosuke-suzuki", apps: 10, goals: 0, division: "Danish Superliga", updatedAt: "2026-10-29", source: "Junnosuke Suzuki" },
@@ -58,10 +58,10 @@ export const seasonStats: SeasonStat[] = [
   { slug: "ritsu-doan", apps: 7, goals: 0, division: "Bundesliga", updatedAt: "2026-11-01", source: "Ritsu Dōan" },
   { slug: "sota-nakamura", apps: 7, goals: 0, division: "Ligue 1", updatedAt: "2026-10-18", source: "Sōta Nakamura" },
   { slug: "taiga-hata", apps: 7, goals: 0, division: "Belgian Pro League", updatedAt: "2026-09-20", source: "Taiga Hata" },
+  { slug: "takumi-minamino", apps: 7, goals: 0, division: "Ligue 1", updatedAt: "2026-12-13", source: "Takumi Minamino" },
   { slug: "ayumu-seko", apps: 6, goals: 0, division: null, updatedAt: "2026-10-10", source: "Ayumu Seko" },
   { slug: "daiki-hashioka", apps: 6, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Daiki Hashioka" },
   { slug: "koki-machida", apps: 6, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Kōki Machida" },
-  { slug: "takumi-minamino", apps: 6, goals: 0, division: "Ligue 1", updatedAt: "2026-12-10", source: "Takumi Minamino" },
   { slug: "takuya-ogiwara", apps: 6, goals: 0, division: "Belgian Pro League", updatedAt: "2026-10-11", source: "Takuya Ogiwara" },
   { slug: "kaito-mizuta", apps: 5, goals: 0, division: "Ligue 1", updatedAt: "2026-10-18", source: "Kaito Mizuta" },
   { slug: "kento-shiogai", apps: 5, goals: 0, division: "2. Bundesliga", updatedAt: "2026-09-12", source: "Kento Shiogai" },
@@ -70,9 +70,9 @@ export const seasonStats: SeasonStat[] = [
   { slug: "shunsuke-mito", apps: 5, goals: 0, division: "Eredivisie", updatedAt: "2026-09-04", source: "Shunsuke Mito" },
   { slug: "tomoya-ando", apps: 5, goals: 0, division: "2. Bundesliga", updatedAt: "2026-09-20", source: "Tomoya Ando" },
   { slug: "genki-haraguchi", apps: 4, goals: 0, division: "Challenger Pro League", updatedAt: "2026-09-06", source: "Genki Haraguchi" },
+  { slug: "hiroki-ito", apps: 4, goals: 0, division: "Bundesliga", updatedAt: "2026-12-13", source: "Hiroki Itō (footballer, born 1999)" },
   { slug: "zento-uno", apps: 4, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Zento Uno" },
   { slug: "gaku-nawata", apps: 3, goals: 0, division: "J1 League", updatedAt: "2026-10-11", source: "Gaku Nawata" },
-  { slug: "hiroki-ito", apps: 3, goals: 0, division: "Bundesliga", updatedAt: "2026-12-08", source: "Hiroki Itō (footballer, born 1999)" },
   { slug: "satoshi-tanaka", apps: 3, goals: 0, division: "Bundesliga", updatedAt: "2026-09-20", source: "Satoshi Tanaka" },
   { slug: "takehiro-tomiyasu", apps: 3, goals: 0, division: "Premier League", updatedAt: "2026-09-20", source: "Takehiro Tomiyasu" },
   { slug: "rihito-yamamoto", apps: 1, goals: 0, division: "Bundesliga", updatedAt: "2026-10-25", source: "Rihito Yamamoto" },
@@ -85,7 +85,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "ryunosuke-sato", apps: 0, goals: 0, division: "La Liga", updatedAt: "2026-03-06", source: "Ryūnosuke Satō" },
   { slug: "shiou-fukuda", apps: 0, goals: 0, division: "2. Bundesliga", updatedAt: "2026-05-17", source: "Shiō Fukuda" },
   { slug: "sota-kawasaki", apps: 0, goals: 0, division: "Bundesliga", updatedAt: "2026-10-27", source: "Sōta Kawasaki" },
-  { slug: "yukinari-sugawara", apps: 0, goals: 0, division: "Championship", updatedAt: "2026-10-27", source: "Yukinari Sugawara" },
+  { slug: "yukinari-sugawara", apps: 0, goals: 0, division: "Championship", updatedAt: "2026-12-12", source: "Yukinari Sugawara" },
 ];
 
 export const seasonStatMap = Object.fromEntries(seasonStats.map((s) => [s.slug, s]));

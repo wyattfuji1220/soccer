@@ -3193,7 +3193,7 @@ export const alumni: Alumnus[] = [
     article: "長野星輝",
     from: 2025,
     to: 2026,
-    spells: [{ club: "GKS Wikielec", country: "POL", from: 2025, to: 2026 }],
+    spells: [{ club: "GKS ビキエレツ", country: "POL", from: 2025, to: 2026 }],
   },
   {
     nameJa: "碇明日麻",

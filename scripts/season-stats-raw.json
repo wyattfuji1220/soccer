@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-13",
+ "takenAt": "2026-12-14",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -52,10 +52,10 @@
   },
   "伊藤洋輝": {
    "division": "Bundesliga",
-   "apps": 3,
+   "apps": 4,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-13",
    "source": "Hiroki Itō (footballer, born 1999)"
   },
   "宇野禅斗": {
@@ -124,10 +124,10 @@
   },
   "久保建英": {
    "division": "La Liga",
-   "apps": 10,
+   "apps": 11,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-12-10",
+   "updatedAt": "2026-12-13",
    "source": "Takefusa Kubo"
   },
   "橋岡大樹": {
@@ -335,7 +335,7 @@
    "apps": 0,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-27",
+   "updatedAt": "2026-12-12",
    "source": "Yukinari Sugawara"
   },
   "瀬古歩夢": {
@@ -476,10 +476,10 @@
   },
   "南野拓実": {
    "division": "Ligue 1",
-   "apps": 6,
+   "apps": 7,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-10",
+   "updatedAt": "2026-12-13",
    "source": "Takumi Minamino"
   },
   "畑大雅": {
@@ -564,10 +564,10 @@
   },
   "鈴木彩艶": {
    "division": "Premier League",
-   "apps": 13,
+   "apps": 14,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-13",
    "source": "Zion Suzuki"
   },
   "鈴木淳之介": {
