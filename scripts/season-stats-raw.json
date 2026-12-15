@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-14",
+ "takenAt": "2026-12-15",
  "players": {
   "トビアス・ストーム": {
    "division": "Eredivisie",
@@ -119,7 +119,7 @@
    "apps": 0,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-12",
    "source": "Reo Hatate"
   },
   "久保建英": {
@@ -180,10 +180,10 @@
   },
   "高岡伶颯": {
    "division": "Challenger Pro League",
-   "apps": 12,
+   "apps": 13,
    "goals": 3,
    "european": true,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-12",
    "source": "Rento Takaoka"
   },
   "佐藤龍之介": {

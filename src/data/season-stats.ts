@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-14";
+export const seasonTakenAt = "2026-12-15";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 20, goals: 4, division: "Championship", updatedAt: "2026-12-12", source: "Kuryu Matsuki" },
@@ -81,7 +81,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "kaoru-mitoma", apps: 0, goals: 0, division: "Premier League", updatedAt: "2026-05-09", source: "Kaoru Mitoma" },
   { slug: "kazunari-kita", apps: 0, goals: 0, division: "Segunda División", updatedAt: "2026-05-24", source: "Kazunari Kita" },
   { slug: "kota-takai", apps: 0, goals: 0, division: "Belgian Pro League", updatedAt: "2026-04-25", source: "Kōta Takai" },
-  { slug: "reo-hatate", apps: 0, goals: 0, division: null, updatedAt: "2026-12-09", source: "Reo Hatate" },
+  { slug: "reo-hatate", apps: 0, goals: 0, division: null, updatedAt: "2026-12-12", source: "Reo Hatate" },
   { slug: "ryunosuke-sato", apps: 0, goals: 0, division: "La Liga", updatedAt: "2026-03-06", source: "Ryūnosuke Satō" },
   { slug: "shiou-fukuda", apps: 0, goals: 0, division: "2. Bundesliga", updatedAt: "2026-05-17", source: "Shiō Fukuda" },
   { slug: "sota-kawasaki", apps: 0, goals: 0, division: "Bundesliga", updatedAt: "2026-10-27", source: "Sōta Kawasaki" },
