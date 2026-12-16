@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-15";
+export const seasonTakenAt = "2026-12-16";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 20, goals: 4, division: "Championship", updatedAt: "2026-12-12", source: "Kuryu Matsuki" },
