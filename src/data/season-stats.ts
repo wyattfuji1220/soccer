@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-16";
+export const seasonTakenAt = "2026-12-17";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "kuryu-matsuki", apps: 20, goals: 4, division: "Championship", updatedAt: "2026-12-12", source: "Kuryu Matsuki" },
@@ -27,7 +27,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
-  { slug: "takefusa-kubo", apps: 11, goals: 1, division: "La Liga", updatedAt: "2026-12-13", source: "Takefusa Kubo" },
+  { slug: "takefusa-kubo", apps: 11, goals: 1, division: "La Liga", updatedAt: "2026-12-16", source: "Takefusa Kubo" },
   { slug: "yuki-ohashi", apps: 9, goals: 1, division: "Championship", updatedAt: "2026-12-08", source: "Yūki Ōhashi" },
   { slug: "ayumu-yokoyama", apps: 8, goals: 1, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Ayumu Yokoyama" },
   { slug: "keito-nakamura", apps: 8, goals: 1, division: "Ligue 1", updatedAt: "2026-11-29", source: "Keito Nakamura" },
