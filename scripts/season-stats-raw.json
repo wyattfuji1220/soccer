@@ -1,7 +1,15 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-18",
+ "takenAt": "2026-12-19",
  "players": {
+  "チェイス・アンリ": {
+   "division": "Austrian Bundesliga",
+   "apps": 3,
+   "goals": 1,
+   "european": true,
+   "updatedAt": "2026-12-13",
+   "source": "Anrie Chase"
+  },
   "トビアス・ストーム": {
    "division": "Eredivisie",
    "apps": 9,
@@ -52,10 +60,10 @@
   },
   "伊藤洋輝": {
    "division": "Bundesliga",
-   "apps": 4,
+   "apps": 5,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-18",
    "source": "Hiroki Itō (footballer, born 1999)"
   },
   "宇野禅斗": {
@@ -276,10 +284,10 @@
   },
   "小林友希": {
    "division": "Ekstraklasa",
-   "apps": 5,
+   "apps": 11,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-09-03",
+   "updatedAt": "2026-12-16",
    "source": "Yuki Kobayashi (footballer, born 2000)"
   },
   "松岡大起": {
@@ -540,10 +548,10 @@
   },
   "北野颯太": {
    "division": "Austrian Bundesliga",
-   "apps": 8,
+   "apps": 9,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-10-18",
+   "updatedAt": "2026-12-13",
    "source": "Sōta Kitano"
   },
   "毎熊晟矢": {
