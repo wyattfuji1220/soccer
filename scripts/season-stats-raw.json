@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-19",
+ "takenAt": "2026-12-20",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -132,10 +132,10 @@
   },
   "久保建英": {
    "division": "La Liga",
-   "apps": 11,
+   "apps": 12,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-12-16",
+   "updatedAt": "2026-12-19",
    "source": "Takefusa Kubo"
   },
   "橋岡大樹": {
@@ -220,10 +220,10 @@
   },
   "坂元達裕": {
    "division": "Premier League",
-   "apps": 7,
-   "goals": 2,
+   "apps": 12,
+   "goals": 3,
    "european": true,
-   "updatedAt": "2026-11-21",
+   "updatedAt": "2026-12-19",
    "source": "Tatsuhiro Sakamoto"
   },
   "三戸舜介": {
@@ -300,10 +300,10 @@
   },
   "松木玖生": {
    "division": "Championship",
-   "apps": 20,
-   "goals": 4,
+   "apps": 21,
+   "goals": 5,
    "european": true,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-19",
    "source": "Kuryu Matsuki"
   },
   "上田綺世": {
@@ -588,10 +588,10 @@
   },
   "鈴木唯人": {
    "division": "Bundesliga",
-   "apps": 7,
-   "goals": 4,
+   "apps": 12,
+   "goals": 7,
    "european": true,
-   "updatedAt": "2026-10-31",
+   "updatedAt": "2026-12-20",
    "source": "Yuito Suzuki"
   }
  }

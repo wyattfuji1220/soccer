@@ -11,23 +11,23 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-19";
+export const seasonTakenAt = "2026-12-20";
 
 export const seasonStats: SeasonStat[] = [
-  { slug: "kuryu-matsuki", apps: 20, goals: 4, division: "Championship", updatedAt: "2026-12-12", source: "Kuryu Matsuki" },
-  { slug: "yuito-suzuki", apps: 7, goals: 4, division: "Bundesliga", updatedAt: "2026-10-31", source: "Yuito Suzuki" },
+  { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
+  { slug: "kuryu-matsuki", apps: 21, goals: 5, division: "Championship", updatedAt: "2026-12-19", source: "Kuryu Matsuki" },
+  { slug: "tatsuhiro-sakamoto", apps: 12, goals: 3, division: "Premier League", updatedAt: "2026-12-19", source: "Tatsuhiro Sakamoto" },
   { slug: "taichi-hara", apps: 9, goals: 3, division: "2. Bundesliga", updatedAt: "2026-10-23", source: "Taichi Hara" },
   { slug: "ayase-ueda", apps: 4, goals: 3, division: "Eredivisie", updatedAt: "2026-12-09", source: "Ayase Ueda" },
   { slug: "junya-ito", apps: 14, goals: 2, division: "Belgian Pro League", updatedAt: "2026-12-12", source: "Junya Itō" },
   { slug: "daiki-matsuoka", apps: 11, goals: 2, division: "Slovak First Football League", updatedAt: "2026-10-31", source: "Daiki Matsuoka" },
   { slug: "ryuya-morishita", apps: 11, goals: 2, division: "Championship", updatedAt: "2026-10-17", source: "Ryōya Morishita" },
   { slug: "kodai-sano", apps: 10, goals: 2, division: "Eredivisie", updatedAt: "2026-11-04", source: "Kodai Sano (footballer)" },
-  { slug: "tatsuhiro-sakamoto", apps: 7, goals: 2, division: "Premier League", updatedAt: "2026-11-21", source: "Tatsuhiro Sakamoto" },
   { slug: "shuto-machino", apps: 6, goals: 2, division: "Bundesliga", updatedAt: "2026-10-31", source: "Shūto Machino" },
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
-  { slug: "takefusa-kubo", apps: 11, goals: 1, division: "La Liga", updatedAt: "2026-12-16", source: "Takefusa Kubo" },
+  { slug: "takefusa-kubo", apps: 12, goals: 1, division: "La Liga", updatedAt: "2026-12-19", source: "Takefusa Kubo" },
   { slug: "yuki-kobayashi", apps: 11, goals: 1, division: "Ekstraklasa", updatedAt: "2026-12-16", source: "Yuki Kobayashi (footballer, born 2000)" },
   { slug: "sota-kitano", apps: 9, goals: 1, division: "Austrian Bundesliga", updatedAt: "2026-12-13", source: "Sōta Kitano" },
   { slug: "yuki-ohashi", apps: 9, goals: 1, division: "Championship", updatedAt: "2026-12-08", source: "Yūki Ōhashi" },

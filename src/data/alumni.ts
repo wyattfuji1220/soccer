@@ -686,8 +686,8 @@ export const alumni: Alumnus[] = [
     nameJa: "吉田麻也",
     article: "吉田麻也",
     from: 2010,
-    to: null,
-    spells: [{ club: "VVVフェンロー", country: "NED", from: 2010, to: 2012 }, { club: "サウサンプトンFC", country: "ENG", from: 2012, to: 2020 }, { club: "UCサンプドリア", country: "ITA", from: 2020, to: 2020 }, { club: "サンプドリア", country: "ITA", from: 2020, to: 2022 }, { club: "シャルケ04", country: "GER", from: 2022, to: 2023 }, { club: "ロサンゼルス・ギャラクシー", country: "USA", from: 2023, to: null }],
+    to: 2026,
+    spells: [{ club: "VVVフェンロー", country: "NED", from: 2010, to: 2012 }, { club: "サウサンプトンFC", country: "ENG", from: 2012, to: 2020 }, { club: "UCサンプドリア", country: "ITA", from: 2020, to: 2020 }, { club: "サンプドリア", country: "ITA", from: 2020, to: 2022 }, { club: "シャルケ04", country: "GER", from: 2022, to: 2023 }, { club: "ロサンゼルス・ギャラクシー", country: "USA", from: 2023, to: 2026 }],
   },
   {
     nameJa: "後藤史",
@@ -3193,7 +3193,7 @@ export const alumni: Alumnus[] = [
     article: "長野星輝",
     from: 2025,
     to: 2026,
-    spells: [{ club: "GKS ビキエレツ", country: "POL", from: 2025, to: 2026 }],
+    spells: [{ club: "GKS ヴィキェレツ", country: "POL", from: 2025, to: 2026 }],
   },
   {
     nameJa: "碇明日麻",
