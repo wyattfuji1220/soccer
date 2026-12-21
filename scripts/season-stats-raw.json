@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-20",
+ "takenAt": "2026-12-21",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -164,8 +164,8 @@
   },
   "後藤啓介": {
    "division": "Bundesliga",
-   "apps": 7,
-   "goals": 1,
+   "apps": 8,
+   "goals": 2,
    "european": true,
    "updatedAt": "2026-10-31",
    "source": "Keisuke Gotō"
@@ -188,10 +188,10 @@
   },
   "高岡伶颯": {
    "division": "Challenger Pro League",
-   "apps": 13,
+   "apps": 14,
    "goals": 3,
    "european": true,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-18",
    "source": "Rento Takaoka"
   },
   "佐藤龍之介": {
@@ -343,7 +343,7 @@
    "apps": 0,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-20",
    "source": "Yukinari Sugawara"
   },
   "瀬古歩夢": {
@@ -444,10 +444,10 @@
   },
   "田中聡": {
    "division": "Bundesliga",
-   "apps": 3,
+   "apps": 11,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-09-20",
+   "updatedAt": "2026-12-20",
    "source": "Satoshi Tanaka"
   },
   "田中碧": {
@@ -487,7 +487,7 @@
    "apps": 7,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-20",
    "source": "Takumi Minamino"
   },
   "畑大雅": {
