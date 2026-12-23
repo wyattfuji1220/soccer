@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-22";
+export const seasonTakenAt = "2026-12-23";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
@@ -45,19 +45,19 @@ export const seasonStats: SeasonStat[] = [
   { slug: "koki-saito", apps: 2, goals: 1, division: "EFL Championship", updatedAt: "2026-08-29", source: "Kōki Saitō (footballer)" },
   { slug: "tomoki-iwata", apps: 18, goals: 0, division: "Championship", updatedAt: "2026-11-28", source: "Tomoki Iwata" },
   { slug: "zion-suzuki", apps: 15, goals: 0, division: "Premier League", updatedAt: "2026-12-21", source: "Zion Suzuki" },
+  { slug: "kaishu-sano", apps: 13, goals: 0, division: "Bundesliga", updatedAt: "2026-12-13", source: "Kaishū Sano" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },
   { slug: "ao-tanaka", apps: 12, goals: 0, division: "Premier League", updatedAt: "2026-12-02", source: "Ao Tanaka" },
+  { slug: "ritsu-doan", apps: 12, goals: 0, division: "Bundesliga", updatedAt: "2026-12-19", source: "Ritsu Dōan" },
   { slug: "satoshi-tanaka", apps: 11, goals: 0, division: "Bundesliga", updatedAt: "2026-12-20", source: "Satoshi Tanaka" },
   { slug: "sho-fukuda", apps: 11, goals: 0, division: "Danish Superliga", updatedAt: "2026-12-01", source: "Shō Fukuda" },
   { slug: "junnosuke-suzuki", apps: 10, goals: 0, division: "Danish Superliga", updatedAt: "2026-10-29", source: "Junnosuke Suzuki" },
   { slug: "keigo-tsunemoto", apps: 9, goals: 0, division: "Swiss Super League", updatedAt: "2026-10-02", source: "Keigo Tsunemoto" },
+  { slug: "keita-kosugi", apps: 9, goals: 0, division: "Bundesliga", updatedAt: "2026-12-19", source: "Keita Kosugi" },
   { slug: "tobias-storm", apps: 9, goals: 0, division: "Eredivisie", updatedAt: "2026-10-25", source: "Tobias Storm" },
   { slug: "tsuyoshi-watanabe", apps: 9, goals: 0, division: "Eredivisie", updatedAt: "2026-11-03", source: "Tsuyoshi Watanabe" },
-  { slug: "kaishu-sano", apps: 8, goals: 0, division: "Bundesliga", updatedAt: "2026-10-30", source: "Kaishū Sano" },
   { slug: "mio-backhaus", apps: 8, goals: 0, division: "Bundesliga", updatedAt: "2026-10-31", source: "Mio Backhaus" },
-  { slug: "keita-kosugi", apps: 7, goals: 0, division: "Bundesliga", updatedAt: "2026-11-01", source: "Keita Kosugi" },
   { slug: "nikki-havenaar", apps: 7, goals: 0, division: "Belgian Pro League", updatedAt: "2026-10-25", source: "Nikki Havenaar" },
-  { slug: "ritsu-doan", apps: 7, goals: 0, division: "Bundesliga", updatedAt: "2026-11-01", source: "Ritsu Dōan" },
   { slug: "sota-nakamura", apps: 7, goals: 0, division: "Ligue 1", updatedAt: "2026-10-18", source: "Sōta Nakamura" },
   { slug: "taiga-hata", apps: 7, goals: 0, division: "Belgian Pro League", updatedAt: "2026-09-20", source: "Taiga Hata" },
   { slug: "takumi-minamino", apps: 7, goals: 0, division: "Ligue 1", updatedAt: "2026-12-20", source: "Takumi Minamino" },
