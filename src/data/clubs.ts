@@ -7,7 +7,7 @@ import type { Club } from "@/lib/types";
  * リダイレクト解決で正式な記事名に寄せている。
  * 現所属選手がいる、または過去に2人以上が在籍したクラブだけを収録している。
  *
- * 最終取得: 2026-12-23
+ * 最終取得: 2026-12-24
  */
 export const clubs: Club[] = [
   {
@@ -970,14 +970,14 @@ export const clubs: Club[] = [
     name: "セルティックFC",
     nameEn: "Celtic F.C.",
     article: "セルティックFC",
-    countries: ["SCO"],
+    countries: ["SCO", "POR"],
     currentPlayers: [],
     pastPlayers: [
       { nameJa: "岩田智輝", years: "2023", loan: true },
       { nameJa: "旗手怜央", years: "2022-2026", loan: false },
       { nameJa: "山田新", years: "2025-", loan: false },
       { nameJa: "小林友希", years: "2023-2024", loan: false },
-      { nameJa: "前田大然", years: "2022", loan: true },
+      { nameJa: "前田大然", years: "2019-2020", loan: true },
     ],
   },
   {
@@ -1332,18 +1332,6 @@ export const clubs: Club[] = [
     pastPlayers: [
       { nameJa: "小林友希", years: "2024-2025", loan: false },
       { nameJa: "福井太智", years: "2024", loan: true },
-    ],
-  },
-  {
-    slug: "arminia-bielefeld",
-    name: "アルミニア・ビーレフェルト",
-    nameEn: "Arminia Bielefeld",
-    article: "アルミニア・ビーレフェルト",
-    countries: ["GER"],
-    currentPlayers: [],
-    pastPlayers: [
-      { nameJa: "水多海斗", years: "2023-2025", loan: false },
-      { nameJa: "堂安律", years: "2020-2021", loan: true },
     ],
   },
   {
