@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-24";
+export const seasonTakenAt = "2026-12-25";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
