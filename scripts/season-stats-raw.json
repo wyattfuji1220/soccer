@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-25",
+ "takenAt": "2026-12-26",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -68,10 +68,10 @@
   },
   "宇野禅斗": {
    "division": "Bundesliga",
-   "apps": 4,
+   "apps": 10,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-31",
+   "updatedAt": "2026-12-20",
    "source": "Zento Uno"
   },
   "塩貝健人": {
@@ -420,18 +420,18 @@
   },
   "町田浩樹": {
    "division": "Bundesliga",
-   "apps": 6,
+   "apps": 12,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-31",
+   "updatedAt": "2026-12-20",
    "source": "Kōki Machida"
   },
   "町野修斗": {
    "division": "Bundesliga",
-   "apps": 6,
+   "apps": 11,
    "goals": 2,
    "european": true,
-   "updatedAt": "2026-10-31",
+   "updatedAt": "2026-12-12",
    "source": "Shūto Machino"
   },
   "長田澪": {
@@ -500,10 +500,10 @@
   },
   "板倉滉": {
    "division": "Bundesliga",
-   "apps": 5,
+   "apps": 8,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-31",
+   "updatedAt": "2026-12-20",
    "source": "Kō Itakura"
   },
   "冨安健洋": {
