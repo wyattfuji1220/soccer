@@ -11,11 +11,11 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-26";
+export const seasonTakenAt = "2026-12-27";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
-  { slug: "kuryu-matsuki", apps: 21, goals: 5, division: "Championship", updatedAt: "2026-12-19", source: "Kuryu Matsuki" },
+  { slug: "kuryu-matsuki", apps: 22, goals: 5, division: "Championship", updatedAt: "2026-12-26", source: "Kuryu Matsuki" },
   { slug: "tatsuhiro-sakamoto", apps: 12, goals: 3, division: "Premier League", updatedAt: "2026-12-19", source: "Tatsuhiro Sakamoto" },
   { slug: "taichi-hara", apps: 9, goals: 3, division: "2. Bundesliga", updatedAt: "2026-10-23", source: "Taichi Hara" },
   { slug: "ayase-ueda", apps: 4, goals: 3, division: "Eredivisie", updatedAt: "2026-12-09", source: "Ayase Ueda" },
@@ -27,6 +27,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "kodai-sano", apps: 10, goals: 2, division: "Eredivisie", updatedAt: "2026-11-04", source: "Kodai Sano (footballer)" },
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
+  { slug: "koki-saito", apps: 16, goals: 1, division: "EFL Championship", updatedAt: "2026-12-26", source: "Kōki Saitō (footballer)" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
   { slug: "takefusa-kubo", apps: 12, goals: 1, division: "La Liga", updatedAt: "2026-12-19", source: "Takefusa Kubo" },
   { slug: "yuki-kobayashi", apps: 11, goals: 1, division: "Ekstraklasa", updatedAt: "2026-12-16", source: "Yuki Kobayashi (footballer, born 2000)" },
@@ -42,9 +43,8 @@ export const seasonStats: SeasonStat[] = [
   { slug: "yu-hirakawa", apps: 5, goals: 1, division: "EFL Championship", updatedAt: "2026-09-05", source: "Yū Hirakawa" },
   { slug: "anrie-chase", apps: 3, goals: 1, division: "Austrian Bundesliga", updatedAt: "2026-12-13", source: "Anrie Chase" },
   { slug: "yuta-nakayama", apps: 3, goals: 1, division: "J1 League", updatedAt: "2026-10-15", source: "Yūta Nakayama" },
-  { slug: "koki-saito", apps: 2, goals: 1, division: "EFL Championship", updatedAt: "2026-08-29", source: "Kōki Saitō (footballer)" },
   { slug: "tomoki-iwata", apps: 18, goals: 0, division: "Championship", updatedAt: "2026-11-28", source: "Tomoki Iwata" },
-  { slug: "zion-suzuki", apps: 15, goals: 0, division: "Premier League", updatedAt: "2026-12-21", source: "Zion Suzuki" },
+  { slug: "zion-suzuki", apps: 16, goals: 0, division: "Premier League", updatedAt: "2026-12-26", source: "Zion Suzuki" },
   { slug: "mio-backhaus", apps: 14, goals: 0, division: "Bundesliga", updatedAt: "2026-12-20", source: "Mio Backhaus" },
   { slug: "kaishu-sano", apps: 13, goals: 0, division: "Bundesliga", updatedAt: "2026-12-13", source: "Kaishū Sano" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },

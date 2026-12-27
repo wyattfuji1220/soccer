@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-26",
+ "takenAt": "2026-12-27",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -300,10 +300,10 @@
   },
   "松木玖生": {
    "division": "Championship",
-   "apps": 21,
+   "apps": 22,
    "goals": 5,
    "european": true,
-   "updatedAt": "2026-12-19",
+   "updatedAt": "2026-12-26",
    "source": "Kuryu Matsuki"
   },
   "上田綺世": {
@@ -356,10 +356,10 @@
   },
   "斉藤光毅": {
    "division": "EFL Championship",
-   "apps": 2,
+   "apps": 16,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-08-29",
+   "updatedAt": "2026-12-26",
    "source": "Kōki Saitō (footballer)"
   },
   "石渡ネルソン": {
@@ -572,10 +572,10 @@
   },
   "鈴木彩艶": {
    "division": "Premier League",
-   "apps": 15,
+   "apps": 16,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-21",
+   "updatedAt": "2026-12-26",
    "source": "Zion Suzuki"
   },
   "鈴木淳之介": {
