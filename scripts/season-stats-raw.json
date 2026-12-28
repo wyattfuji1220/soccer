@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-27",
+ "takenAt": "2026-12-28",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -76,10 +76,10 @@
   },
   "塩貝健人": {
    "division": "2. Bundesliga",
-   "apps": 5,
-   "goals": 0,
+   "apps": 11,
+   "goals": 1,
    "european": true,
-   "updatedAt": "2026-09-12",
+   "updatedAt": "2026-12-27",
    "source": "Kento Shiogai"
   },
   "横山歩夢": {
@@ -116,10 +116,10 @@
   },
   "喜多壱也": {
    "division": "Segunda División",
-   "apps": 0,
-   "goals": 0,
+   "apps": 16,
+   "goals": 1,
    "european": true,
-   "updatedAt": "2026-05-24",
+   "updatedAt": "2026-12-28",
    "source": "Kazunari Kita"
   },
   "旗手怜央": {

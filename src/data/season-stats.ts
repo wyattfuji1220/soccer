@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-27";
+export const seasonTakenAt = "2026-12-28";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
@@ -27,9 +27,11 @@ export const seasonStats: SeasonStat[] = [
   { slug: "kodai-sano", apps: 10, goals: 2, division: "Eredivisie", updatedAt: "2026-11-04", source: "Kodai Sano (footballer)" },
   { slug: "atsuki-ito", apps: 4, goals: 2, division: "EFL Championship", updatedAt: "2026-10-13", source: "Atsuki Itō" },
   { slug: "koji-miyoshi", apps: 4, goals: 2, division: null, updatedAt: "2026-08-28", source: "Kōji Miyoshi" },
+  { slug: "kazunari-kita", apps: 16, goals: 1, division: "Segunda División", updatedAt: "2026-12-28", source: "Kazunari Kita" },
   { slug: "koki-saito", apps: 16, goals: 1, division: "EFL Championship", updatedAt: "2026-12-26", source: "Kōki Saitō (footballer)" },
   { slug: "daichi-kamada", apps: 13, goals: 1, division: "Premier League", updatedAt: "2026-12-02", source: "Daichi Kamada" },
   { slug: "takefusa-kubo", apps: 12, goals: 1, division: "La Liga", updatedAt: "2026-12-19", source: "Takefusa Kubo" },
+  { slug: "kento-shiogai", apps: 11, goals: 1, division: "2. Bundesliga", updatedAt: "2026-12-27", source: "Kento Shiogai" },
   { slug: "yuki-kobayashi", apps: 11, goals: 1, division: "Ekstraklasa", updatedAt: "2026-12-16", source: "Yuki Kobayashi (footballer, born 2000)" },
   { slug: "sota-kitano", apps: 9, goals: 1, division: "Austrian Bundesliga", updatedAt: "2026-12-13", source: "Sōta Kitano" },
   { slug: "yuki-ohashi", apps: 9, goals: 1, division: "Championship", updatedAt: "2026-12-08", source: "Yūki Ōhashi" },
@@ -69,7 +71,6 @@ export const seasonStats: SeasonStat[] = [
   { slug: "takuya-ogiwara", apps: 6, goals: 0, division: "Belgian Pro League", updatedAt: "2026-10-11", source: "Takuya Ogiwara" },
   { slug: "hiroki-ito", apps: 5, goals: 0, division: "Bundesliga", updatedAt: "2026-12-18", source: "Hiroki Itō (footballer, born 1999)" },
   { slug: "kaito-mizuta", apps: 5, goals: 0, division: "Ligue 1", updatedAt: "2026-10-18", source: "Kaito Mizuta" },
-  { slug: "kento-shiogai", apps: 5, goals: 0, division: "2. Bundesliga", updatedAt: "2026-09-12", source: "Kento Shiogai" },
   { slug: "seiya-maikuma", apps: 5, goals: 0, division: "Eredivisie", updatedAt: "2026-10-22", source: "Seiya Maikuma" },
   { slug: "shunsuke-mito", apps: 5, goals: 0, division: "Eredivisie", updatedAt: "2026-09-04", source: "Shunsuke Mito" },
   { slug: "tomoya-ando", apps: 5, goals: 0, division: "2. Bundesliga", updatedAt: "2026-09-20", source: "Tomoya Ando" },
@@ -80,7 +81,6 @@ export const seasonStats: SeasonStat[] = [
   { slug: "rion-ichihara", apps: 1, goals: 0, division: "Eredivisie", updatedAt: "2026-10-22", source: "Rion Ichihara" },
   { slug: "hidemasa-morita", apps: 0, goals: 0, division: "Premier League", updatedAt: "2026-08-25", source: "Hidemasa Morita" },
   { slug: "kaoru-mitoma", apps: 0, goals: 0, division: "Premier League", updatedAt: "2026-05-09", source: "Kaoru Mitoma" },
-  { slug: "kazunari-kita", apps: 0, goals: 0, division: "Segunda División", updatedAt: "2026-05-24", source: "Kazunari Kita" },
   { slug: "kota-takai", apps: 0, goals: 0, division: "Belgian Pro League", updatedAt: "2026-04-25", source: "Kōta Takai" },
   { slug: "reo-hatate", apps: 0, goals: 0, division: null, updatedAt: "2026-12-19", source: "Reo Hatate" },
   { slug: "ryunosuke-sato", apps: 0, goals: 0, division: "La Liga", updatedAt: "2026-03-06", source: "Ryūnosuke Satō" },
