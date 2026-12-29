@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-28",
+ "takenAt": "2026-12-29",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -100,10 +100,10 @@
   },
   "鎌田大地": {
    "division": "Premier League",
-   "apps": 13,
+   "apps": 17,
    "goals": 1,
    "european": true,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-27",
    "source": "Daichi Kamada"
   },
   "岩田智輝": {
@@ -511,7 +511,7 @@
    "apps": 3,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-09-20",
+   "updatedAt": "2026-12-10",
    "source": "Takehiro Tomiyasu"
   },
   "福田師王": {
