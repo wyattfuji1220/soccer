@@ -11,6 +11,16 @@ import type { Transfer } from "@/lib/types";
  */
 export const transfers: Transfer[] = [
   {
+    date: "2026-12-30",
+    slug: "ryunosuke-sato",
+    nameJa: "佐藤龍之介",
+    kind: "move",
+    fromClub: "バレンシアCF",
+    toClub: "CDエルデンセ",
+    fromLeague: "la-liga",
+    toLeague: "segunda-division",
+  },
+  {
     date: "2026-11-26",
     slug: "ryotaro-ito",
     nameJa: "伊藤涼太郎",

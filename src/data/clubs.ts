@@ -7,7 +7,7 @@ import type { Club } from "@/lib/types";
  * リダイレクト解決で正式な記事名に寄せている。
  * 現所属選手がいる、または過去に2人以上が在籍したクラブだけを収録している。
  *
- * 最終取得: 2026-12-29
+ * 最終取得: 2026-12-30
  */
 export const clubs: Club[] = [
   {
@@ -511,10 +511,10 @@ export const clubs: Club[] = [
     ],
   },
   {
-    slug: "valencia-cf",
-    name: "バレンシアCF",
-    nameEn: "Valencia CF",
-    article: "バレンシアCF",
+    slug: "cd-eldense",
+    name: "CDエルデンセ",
+    nameEn: "CD Eldense",
+    article: "CDエルデンセ",
     countries: ["ESP"],
     currentPlayers: ["佐藤龍之介"],
     pastPlayers: [

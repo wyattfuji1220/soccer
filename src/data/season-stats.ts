@@ -11,11 +11,11 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-29";
+export const seasonTakenAt = "2026-12-30";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
-  { slug: "kuryu-matsuki", apps: 22, goals: 5, division: "Championship", updatedAt: "2026-12-26", source: "Kuryu Matsuki" },
+  { slug: "kuryu-matsuki", apps: 23, goals: 5, division: "Championship", updatedAt: "2026-12-29", source: "Kuryu Matsuki" },
   { slug: "tatsuhiro-sakamoto", apps: 12, goals: 3, division: "Premier League", updatedAt: "2026-12-19", source: "Tatsuhiro Sakamoto" },
   { slug: "taichi-hara", apps: 9, goals: 3, division: "2. Bundesliga", updatedAt: "2026-10-23", source: "Taichi Hara" },
   { slug: "ayase-ueda", apps: 4, goals: 3, division: "Eredivisie", updatedAt: "2026-12-09", source: "Ayase Ueda" },
