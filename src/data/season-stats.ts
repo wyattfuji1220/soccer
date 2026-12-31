@@ -11,7 +11,7 @@ import type { SeasonStat } from "@/lib/types";
  * まだ今季の行が書かれていないということで、0試合という意味ではない。
  */
 export const season = "2026-27";
-export const seasonTakenAt = "2026-12-30";
+export const seasonTakenAt = "2026-12-31";
 
 export const seasonStats: SeasonStat[] = [
   { slug: "yuito-suzuki", apps: 12, goals: 7, division: "Bundesliga", updatedAt: "2026-12-20", source: "Yuito Suzuki" },
@@ -46,7 +46,7 @@ export const seasonStats: SeasonStat[] = [
   { slug: "anrie-chase", apps: 3, goals: 1, division: "Austrian Bundesliga", updatedAt: "2026-12-13", source: "Anrie Chase" },
   { slug: "yuta-nakayama", apps: 3, goals: 1, division: "J1 League", updatedAt: "2026-10-15", source: "Yūta Nakayama" },
   { slug: "tomoki-iwata", apps: 18, goals: 0, division: "Championship", updatedAt: "2026-11-28", source: "Tomoki Iwata" },
-  { slug: "zion-suzuki", apps: 16, goals: 0, division: "Premier League", updatedAt: "2026-12-26", source: "Zion Suzuki" },
+  { slug: "zion-suzuki", apps: 17, goals: 0, division: "Premier League", updatedAt: "2026-12-30", source: "Zion Suzuki" },
   { slug: "mio-backhaus", apps: 14, goals: 0, division: "Bundesliga", updatedAt: "2026-12-20", source: "Mio Backhaus" },
   { slug: "kaishu-sano", apps: 13, goals: 0, division: "Bundesliga", updatedAt: "2026-12-13", source: "Kaishū Sano" },
   { slug: "shinnosuke-fukuda", apps: 13, goals: 0, division: "J1 100 Year Vision League", updatedAt: "2026-08-29", source: "Shinnosuke Fukuda" },

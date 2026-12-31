@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-30",
+ "takenAt": "2026-12-31",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -572,10 +572,10 @@
   },
   "鈴木彩艶": {
    "division": "Premier League",
-   "apps": 16,
+   "apps": 17,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-12-26",
+   "updatedAt": "2026-12-30",
    "source": "Zion Suzuki"
   },
   "鈴木淳之介": {
