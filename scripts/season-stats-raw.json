@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "takenAt": "2026-12-31",
+ "takenAt": "2027-01-01",
  "players": {
   "チェイス・アンリ": {
    "division": "Austrian Bundesliga",
@@ -108,10 +108,10 @@
   },
   "岩田智輝": {
    "division": "Championship",
-   "apps": 18,
-   "goals": 0,
+   "apps": 24,
+   "goals": 1,
    "european": true,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-29",
    "source": "Tomoki Iwata"
   },
   "喜多壱也": {
@@ -300,10 +300,10 @@
   },
   "松木玖生": {
    "division": "Championship",
-   "apps": 23,
+   "apps": 24,
    "goals": 5,
    "european": true,
-   "updatedAt": "2026-12-29",
+   "updatedAt": "2027-01-01",
    "source": "Kuryu Matsuki"
   },
   "上田綺世": {
@@ -311,7 +311,7 @@
    "apps": 4,
    "goals": 3,
    "european": true,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-20",
    "source": "Ayase Ueda"
   },
   "常本佳吾": {
@@ -332,10 +332,10 @@
   },
   "水多海斗": {
    "division": "Ligue 1",
-   "apps": 5,
+   "apps": 11,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-18",
+   "updatedAt": "2026-12-19",
    "source": "Kaito Mizuta"
   },
   "菅原由勢": {
@@ -348,10 +348,10 @@
   },
   "瀬古歩夢": {
    "division": null,
-   "apps": 6,
+   "apps": 12,
    "goals": 0,
    "european": true,
-   "updatedAt": "2026-10-10",
+   "updatedAt": "2026-12-12",
    "source": "Ayumu Seko"
   },
   "斉藤光毅": {
@@ -412,10 +412,10 @@
   },
   "中村草太": {
    "division": "Ligue 1",
-   "apps": 7,
-   "goals": 0,
+   "apps": 12,
+   "goals": 1,
    "european": true,
-   "updatedAt": "2026-10-18",
+   "updatedAt": "2026-12-12",
    "source": "Sōta Nakamura"
   },
   "町田浩樹": {
